@@ -12,6 +12,4 @@ ui-server.log
 !.vscode/settings.json
 *.code-workspace
 .env.example
-.env
-.env.local
-.env.production
+config.bat
